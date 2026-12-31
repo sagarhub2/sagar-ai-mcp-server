@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "old-cell-2153",
   "main": "src/index.ts",
+  "account_id": "47122c10aa27cb9f1c186b2711849185",
   "compatibility_date": "2026-12-31",
   "compatibility_flags": ["nodejs_compat"]
 }
