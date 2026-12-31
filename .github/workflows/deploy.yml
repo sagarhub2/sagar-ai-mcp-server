@@ -1,8 +1,6 @@
 name: Deploy SAGAR AI MCP Server
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
