@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "sagar-ai-mcp-server",
+  "name": "old-cell-2153",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-31",
   "compatibility_flags": ["nodejs_compat"]
